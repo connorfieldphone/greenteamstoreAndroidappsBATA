@@ -1,2 +1,0 @@
-# greenteamstoreAndroidappsBATA
-greenteamstoreAndroidapps
